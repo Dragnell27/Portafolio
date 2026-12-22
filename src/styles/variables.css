@@ -1,0 +1,51 @@
+:root {
+  --color-background: #0b0d12;
+  --color-surface: #141923;
+  --color-surface-secondary: #1b2230;
+
+  --color-primary: #d1f36a;
+  --color-primary-hover: #bde64f;
+
+  --color-text: #f2f3f5;
+  --color-text-secondary: #a4a9b5;
+  --color-text-muted: #6e7583;
+
+  --color-border: rgba(255, 255, 255, 0.09);
+  --color-border-hover: rgba(209, 243, 106, 0.35);
+
+  --color-overlay: rgba(11, 13, 18, 0.75);
+
+  --font-heading: Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --fs-display: clamp(2.75rem, 2rem + 3vw, 5rem);
+  --fs-h1: clamp(2.25rem, 1.75rem + 2vw, 3.5rem);
+  --fs-h2: clamp(1.75rem, 1.4rem + 1.2vw, 2.5rem);
+  --fs-h3: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+  --fs-body-lg: clamp(1.05rem, 1rem + 0.2vw, 1.2rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-label: 0.75rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.5rem;
+
+  --container-max: 1280px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 0.2s;
+  --duration-base: 0.4s;
+  --duration-slow: 0.8s;
+
+  --navbar-height: 76px;
+}

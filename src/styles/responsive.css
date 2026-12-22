@@ -1,0 +1,26 @@
+/*
+  Breakpoints de referencia del proyecto:
+  1440px, 1280px, 1024px, 768px, 480px, 375px.
+  Cada componente/sección define sus propios ajustes;
+  estas reglas cubren solo utilidades compartidas.
+*/
+
+@media (max-width: 1024px) {
+  .container {
+    padding-inline: var(--space-5);
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding-inline: var(--space-4);
+  }
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  max-width: 100vw;
+}

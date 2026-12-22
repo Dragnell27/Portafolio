@@ -1,0 +1,108 @@
+.timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: var(--space-5);
+  padding-bottom: var(--space-8);
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-item__marker {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.timeline-item__marker::before {
+  content: '';
+  position: absolute;
+  top: 24px;
+  bottom: -32px;
+  width: 1px;
+  background: var(--color-border);
+}
+
+.timeline-item:last-child .timeline-item__marker::before {
+  display: none;
+}
+
+.timeline-item__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: 0 0 0 4px var(--color-surface-secondary);
+  z-index: 1;
+}
+
+.timeline-item__period {
+  font-size: var(--fs-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.timeline-item__role {
+  font-size: var(--fs-h3);
+  margin-top: var(--space-2);
+}
+
+.timeline-item__company {
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  margin-top: var(--space-1);
+}
+
+.timeline-item__description {
+  margin-top: var(--space-3);
+  color: var(--color-text-secondary);
+  max-width: 640px;
+}
+
+.timeline-item__responsibilities {
+  margin-top: var(--space-4);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.timeline-item__responsibilities li {
+  position: relative;
+  padding-left: var(--space-4);
+  font-size: var(--fs-small);
+  color: var(--color-text-secondary);
+}
+
+.timeline-item__responsibilities li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 6px;
+  height: 1px;
+  background: var(--color-primary);
+}
+
+.timeline-item__tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.timeline-item__tech li {
+  font-size: var(--fs-label);
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 480px) {
+  .timeline-item {
+    grid-template-columns: 24px 1fr;
+    gap: var(--space-3);
+  }
+}
