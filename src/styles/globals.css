@@ -7,6 +7,8 @@
 }
 
 html {
+  /* Todo el contenido en rem queda un 10 % más compacto. */
+  font-size: 90%;
   scroll-behavior: smooth;
   color-scheme: dark;
 }

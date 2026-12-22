@@ -3,15 +3,19 @@ import type { Technology } from '../types'
 export const technologies: Technology[] = [
   // Backend
   { name: 'Java', category: 'Backend', icon: 'java' },
+  { name: 'Go', category: 'Backend', icon: 'go' },
   { name: 'PHP', category: 'Backend', icon: 'php' },
   { name: 'Laravel', category: 'Backend', icon: 'laravel' },
   { name: 'Spring Boot', category: 'Backend', icon: 'springboot' },
   { name: 'Node.js', category: 'Backend', icon: 'nodedotjs' },
   { name: 'NestJS', category: 'Backend', icon: 'nestjs' },
+  { name: 'Python', category: 'Backend', icon: 'python' },
 
   // Frontend
   { name: 'JavaScript', category: 'Frontend', icon: 'javascript' },
+  { name: 'TypeScript', category: 'Frontend', icon: 'typescript' },
   { name: 'React', category: 'Frontend', icon: 'react' },
+  { name: 'Next.js', category: 'Frontend', icon: 'nextdotjs' },
   { name: 'Angular', category: 'Frontend', icon: 'angular' },
   { name: 'HTML5', category: 'Frontend', icon: 'html5' },
   { name: 'CSS3', category: 'Frontend', icon: 'css' },

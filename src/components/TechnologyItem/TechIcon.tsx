@@ -17,6 +17,10 @@ import postgresql from 'simple-icons/icons/postgresql.svg?raw'
 import git from 'simple-icons/icons/git.svg?raw'
 import socketdotio from 'simple-icons/icons/socketdotio.svg?raw'
 import docker from 'simple-icons/icons/docker.svg?raw'
+import go from 'simple-icons/icons/go.svg?raw'
+import nextdotjs from 'simple-icons/icons/nextdotjs.svg?raw'
+import typescript from 'simple-icons/icons/typescript.svg?raw'
+import python from 'simple-icons/icons/python.svg?raw'
 
 const rawIcons: Record<string, string> = {
   php,
@@ -36,6 +40,10 @@ const rawIcons: Record<string, string> = {
   git,
   socketdotio,
   docker,
+  go,
+  nextdotjs,
+  typescript,
+  python,
 }
 
 /**

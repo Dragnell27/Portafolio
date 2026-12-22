@@ -12,7 +12,7 @@ TypeScript, con identidad "Dark Digital Experience — Editorial Developer Portf
 - Tecnologías agrupadas por categoría, con logos oficiales (simple-icons) y respaldo genérico
   (lucide-react) para las marcas que no tienen logo disponible en ninguna librería (Java, Oracle,
   AWS y LinkedIn).
-- Proyectos presentados como casos de estudio (Innova Tech Web, Innova Tech Desktop, Mi Chat), con
+- Proyectos presentados como casos de estudio (Cuadre, Constructor de módulos y ZonaCero), con
   capturas reales de cada proyecto (recuperadas del repositorio anterior).
 - Línea de tiempo de experiencia profesional (Infodec, IP Total Software, Innova Tech de Occidente).
 - Sección de contacto con enlace `mailto` real y CTAs a GitHub, LinkedIn y CV.
@@ -80,7 +80,7 @@ Reemplaza el archivo manteniendo el mismo nombre, o cambia la ruta en `profile.t
 
 ## Ubicación donde reemplazar capturas de proyectos
 
-`public/images/projects/` (`innova-tech-web.png`, `innova-tech-desktop.jpg`, `mi-chat.png`).
+`public/images/projects/` (`cuadre.webp`, `constructor-modulos.webp`, `zonacero.webp`).
 Para actualizarlas, reemplaza el archivo correspondiente y ajusta la ruta `image` en
 `src/data/projects.ts` si cambias el nombre o la extensión.
 
