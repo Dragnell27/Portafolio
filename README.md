@@ -3,6 +3,8 @@
 Portafolio profesional de Jaider Valencia, Desarrollador Full Stack. One-page en React + Vite +
 TypeScript, con identidad "Dark Digital Experience — Editorial Developer Portfolio".
 
+En línea: **https://jaider-valencia.onrender.com**
+
 ## Resumen de lo implementado
 
 - Navbar sticky con indicador de sección activa, blur de fondo y menú móvil.
@@ -89,18 +91,16 @@ Para actualizarlas, reemplaza el archivo correspondiente y ajusta la ruta `image
 Reemplaza `public/documents/CV_JAIDER_VALENCIA.pdf` por el PDF actualizado, manteniendo el mismo
 nombre de archivo (o actualiza la ruta `cv` en `src/data/profile.ts`).
 
-## Despliegue en Netlify
+## Despliegue
 
-1. Sube el proyecto a un repositorio Git (GitHub/GitLab/Bitbucket).
-2. En Netlify: "Add new site" → "Import an existing project" → selecciona el repositorio.
-3. Build command: `npm run build`.
-4. Publish directory: `dist`.
-5. Despliega. Una vez tengas el dominio final, actualiza:
-   - `<loc>` en `public/sitemap.xml`.
-   - `og:url` / `canonical` en `index.html` si decides agregarlos.
+Publicado como sitio estático en Render, que se vuelve a desplegar con cada push a `main`:
+
+- Build command: `npm ci && npm run build`
+- Publish directory: `dist`
+
+Si cambia el dominio, actualiza `public/sitemap.xml`, `public/robots.txt` y `og:url` / `canonical` en `index.html`.
 
 ## Pendientes antes de producción
 
-- Reemplazar la URL placeholder de `public/sitemap.xml` por el dominio real una vez desplegado.
 - Opcional: agregar certificaciones o métricas reales si llegan a confirmarse (no se incluyeron
   datos no verificados).
