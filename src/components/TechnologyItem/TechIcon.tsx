@@ -1,4 +1,4 @@
-import { Coffee, Cloud, Database } from 'lucide-react'
+import { Coffee, Cloud, Database, DatabaseZap } from 'lucide-react'
 
 import php from 'simple-icons/icons/php.svg?raw'
 import laravel from 'simple-icons/icons/laravel.svg?raw'
@@ -47,13 +47,14 @@ const rawIcons: Record<string, string> = {
 }
 
 /**
- * Java, Oracle y AWS no tienen logo en simple-icons (retirados por marca registrada).
+ * Java, Oracle, AWS y DynamoDB no tienen logo en simple-icons (retirados por marca registrada).
  * Se usa un icono equivalente de Lucide como alternativa confiable.
  */
 const fallbackIcons: Record<string, typeof Coffee> = {
   java: Coffee,
   oracle: Database,
   aws: Cloud,
+  dynamodb: DatabaseZap,
 }
 
 function sanitizeSvg(svg: string): string {

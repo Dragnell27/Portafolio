@@ -26,6 +26,7 @@ export const technologies: Technology[] = [
   { name: 'MySQL', category: 'Bases de datos', icon: 'mysql' },
   { name: 'Oracle', category: 'Bases de datos', icon: 'oracle' },
   { name: 'PostgreSQL', category: 'Bases de datos', icon: 'postgresql' },
+  { name: 'DynamoDB', category: 'Bases de datos', icon: 'dynamodb' },
 
   // Herramientas y ecosistema
   { name: 'Git', category: 'Herramientas y ecosistema', icon: 'git' },

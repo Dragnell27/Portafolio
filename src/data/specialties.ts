@@ -32,6 +32,6 @@ export const specialties: Specialty[] = [
     name: 'Database & Integrations',
     description:
       'Diseño de consultas, integración con diferentes motores de bases de datos y comunicación entre sistemas.',
-    relatedTech: ['Oracle', 'MySQL', 'PostgreSQL'],
+    relatedTech: ['Oracle', 'MySQL', 'PostgreSQL', 'DynamoDB'],
   },
 ]
