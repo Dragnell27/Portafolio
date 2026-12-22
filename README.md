@@ -13,7 +13,7 @@ TypeScript, con identidad "Dark Digital Experience — Editorial Developer Portf
   (lucide-react) para las marcas que no tienen logo disponible en ninguna librería (Java, Oracle,
   AWS y LinkedIn).
 - Proyectos presentados como casos de estudio (Cuadre, Constructor de módulos y ZonaCero), con
-  capturas reales de cada proyecto (recuperadas del repositorio anterior).
+  capturas reales de cada aplicación y enlaces a su demo y repositorio.
 - Línea de tiempo de experiencia profesional (Infodec, IP Total Software, Innova Tech de Occidente).
 - Sección de contacto con enlace `mailto` real y CTAs a GitHub, LinkedIn y CV.
 - Footer minimalista con año dinámico.
